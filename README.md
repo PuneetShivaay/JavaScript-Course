@@ -1,6 +1,14 @@
-# JavaScript-Course
-JavaScript Codes by Lectures
+# JavaScript Course
 
-You can find the all codes of lectures. Just Go to branch and select code as the lecture.
+A collection of JavaScript concepts, examples, and practice code organized lecture by lecture.
 
-https://youtube.com/playlist?list=PLdQ4nlY2CkwXzTQIgraKSwNSa1i_xm0eO
+📚 Topics include:
+
+- JavaScript Basics
+- Data Types
+- Objects
+- Variables and Fundamentals
+- Practice Examples
+
+🎥 Course Playlist:
+[Watch the JavaScript Course](https://youtube.com/playlist?list=PLdQ4nlY2CkwXzTQIgraKSwNSa1i_xm0eO)
